@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="FordRadarPushStats">
+    <option name="eventsSuccess" value="9" />
+    <option name="insightsSuccess" value="4" />
+    <option name="logLines">
+      <list>
+        <option value="1|1788284414294|EVENT|200|03a7c9da-da21-470d-ad89-39501cab82ef|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788284416319|EVENT|200|67afa2d8-4bc7-4192-bc41-3df2a46fa498|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788284417639|EVENT|200|def40054-1e59-402b-89f1-5a22d91c2d91|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788284423618|EVENT|200|e4f9b72f-82dc-4e7a-8ec6-e067f69fd6a8|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788284524038|INSIGHT|200|insights-asanth16|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;insights&quot;:1}}" />
+        <option value="1|1788313297123|EVENT|200|e4f9b72f-82dc-4e7a-8ec6-e067f69fd6a8|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788313311087|INSIGHT|200|insights-asanth16|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;insights&quot;:1}}" />
+        <option value="1|1788314381133|EVENT|200|e4f9b72f-82dc-4e7a-8ec6-e067f69fd6a8|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788314494604|INSIGHT|200|insights-asanth16|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;insights&quot;:1}}" />
+        <option value="1|1788314664358|EVENT|200|26f14385-48dd-4f28-922a-9d0d0c32ab4b|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788314665577|EVENT|200|925039be-2549-4298-ae3f-11badd9fc147|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788325301660|EVENT|200|e4f9b72f-82dc-4e7a-8ec6-e067f69fd6a8|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;sessions&quot;:1,&quot;debug-logs&quot;:1}}" />
+        <option value="1|1788325375187|INSIGHT|200|insights-asanth16|{&quot;accepted&quot;:1,&quot;published&quot;:{&quot;insights&quot;:1}}" />
+      </list>
+    </option>
+  </component>
+</project>
